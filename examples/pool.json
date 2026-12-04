@@ -1,0 +1,163 @@
+{
+  "players": [
+    "Player A",
+    "Player B",
+    "Player C",
+    "Player D"
+  ],
+  "games": [
+    {
+      "id": "game-01",
+      "week": 1,
+      "kickoff": "2030-09-01T17:00:00+00:00",
+      "last": false,
+      "cover": "home",
+      "picks": {
+        "Player A": "home",
+        "Player B": "home",
+        "Player C": "away",
+        "Player D": "home"
+      }
+    },
+    {
+      "id": "game-02",
+      "week": 1,
+      "kickoff": "2030-09-01T17:00:00+00:00",
+      "last": false,
+      "cover": "away",
+      "picks": {
+        "Player A": "away",
+        "Player B": "away",
+        "Player C": "home",
+        "Player D": "away"
+      }
+    },
+    {
+      "id": "game-03",
+      "week": 1,
+      "kickoff": "2030-09-01T20:00:00+00:00",
+      "last": false,
+      "cover": "push",
+      "picks": {
+        "Player A": "home",
+        "Player B": "home",
+        "Player C": "away",
+        "Player D": "home"
+      }
+    },
+    {
+      "id": "game-04",
+      "week": 1,
+      "kickoff": "2030-09-02T20:00:00+00:00",
+      "last": true,
+      "cover": "away",
+      "picks": {
+        "Player A": "away",
+        "Player B": "away",
+        "Player C": "home",
+        "Player D": "home"
+      }
+    },
+    {
+      "id": "game-05",
+      "week": 2,
+      "kickoff": "2030-09-08T17:00:00+00:00",
+      "last": false,
+      "cover": "away",
+      "picks": {
+        "Player A": "home",
+        "Player B": "away",
+        "Player C": "home",
+        "Player D": "away"
+      }
+    },
+    {
+      "id": "game-06",
+      "week": 2,
+      "kickoff": "2030-09-08T17:00:00+00:00",
+      "last": false,
+      "cover": "home",
+      "picks": {
+        "Player A": "home",
+        "Player B": "home",
+        "Player C": "away",
+        "Player D": "home"
+      }
+    },
+    {
+      "id": "game-07",
+      "week": 2,
+      "kickoff": "2030-09-08T20:00:00+00:00",
+      "last": false,
+      "cover": "home",
+      "picks": {
+        "Player A": "home",
+        "Player B": "home",
+        "Player C": "home",
+        "Player D": "away"
+      }
+    },
+    {
+      "id": "game-08",
+      "week": 2,
+      "kickoff": "2030-09-09T20:00:00+00:00",
+      "last": true,
+      "cover": "away",
+      "picks": {
+        "Player A": "away",
+        "Player B": "away",
+        "Player C": "home",
+        "Player D": "away"
+      }
+    },
+    {
+      "id": "game-09",
+      "week": 3,
+      "kickoff": "2030-09-15T17:00:00+00:00",
+      "last": false,
+      "cover": "home",
+      "picks": {
+        "Player A": "home",
+        "Player B": "away",
+        "Player C": "home",
+        "Player D": "away"
+      }
+    },
+    {
+      "id": "game-10",
+      "week": 3,
+      "kickoff": "2030-09-15T17:00:00+00:00",
+      "last": false,
+      "cover": null,
+      "picks": {
+        "Player A": "home",
+        "Player B": "home",
+        "Player D": "away"
+      }
+    },
+    {
+      "id": "game-11",
+      "week": 3,
+      "kickoff": "2030-09-15T20:00:00+00:00",
+      "last": false,
+      "cover": null,
+      "picks": {}
+    },
+    {
+      "id": "game-12",
+      "week": 3,
+      "kickoff": "2030-09-16T20:00:00+00:00",
+      "last": true,
+      "cover": null,
+      "picks": {}
+    }
+  ],
+  "completed_week_winners": {
+    "1": [
+      "Player A"
+    ],
+    "2": [
+      "Player B"
+    ]
+  }
+}
